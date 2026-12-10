@@ -6,10 +6,9 @@ The main cipher functions are `bhctr_crypt` in [tic/bhctr/bhctr.c](tic/bhctr/bhc
 
 Use x86-64 Linux with AES-NI, PCLMULQDQ, AVX and SSSE3. Install GCC, GNU Make and Python 3.10 or later.
 
-Start in the directory containing the extracted `tic-benchmarks` folder.
+After cloning the repository or extracting the ZIP, open a terminal in the folder containing `Makefile`.
 
 ```sh
-cd tic-benchmarks
 python3 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install meson==1.7.2 ninja==1.11.1.4 matplotlib==3.10.8
