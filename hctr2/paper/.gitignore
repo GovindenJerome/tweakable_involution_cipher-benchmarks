@@ -1,0 +1,15 @@
+scratch/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.run.xml
+*.synctex*
+*.nav
+*.snm
+*.toc
