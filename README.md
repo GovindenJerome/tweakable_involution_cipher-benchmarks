@@ -39,6 +39,8 @@ Each run directory holds PDF and PNG plots labeled `simd` or `generic`. The CSV 
 
 For each plot, the command prints throughput at the largest message length shown and at 128 bytes when included. It gives the percentage change for bHCTR relative to HCTR2 and for fHCTR relative to Adiantum, using baseline encryption and decryption separately.
 
+The measurements used in the paper are in `results/with` and `results/without`.
+
 ## Short messages
 
 The first command benchmarks messages up to 512 bytes with per-message key setup. When it prints `Saved measurements`, run the second command to plot the SIMD results.
